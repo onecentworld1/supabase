@@ -41,8 +41,8 @@ In the root of your project, next to `package.json`, create a `.env.local` file 
 </Button>
 
 ```dotenv name=.env.local
-VITE_SUPABASE_URL=<SUBSTITUTE_SUPABASE_URL>
-VITE_SUPABASE_PUBLISHABLE_KEY=<SUBSTITUTE_SUPABASE_PUBLISHABLE_KEY>
+VITE_SUPABASE_URL=<https://vsqevsqfaygesgomykut.supabase.co>
+VITE_SUPABASE_PUBLISHABLE_KEY=<sb_publishable_ZKtmtPVRvy9w4hkSRrHSqg_oPnf3q0c>
 ```
 
 <$Partial path="api_settings.mdx" variables={{ "framework": "react", "tab": "frameworks" }} />
@@ -54,9 +54,9 @@ In your React app, create a `src/lib` directory, create a file called `supabaseC
 ```js name=src/lib/supabaseClient.js
 import { createClient } from '@supabase/supabase-js'
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
-const supabasePublishableKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
-
+const supabaseUrl = https://vsqevsqfaygesgomykut.supabase.co
+const supabasePublishableKey = 
+sb_publishable_ZKtmtPVRvy9w4hkSRrHSqg_oPnf3q0c
 export const supabase = createClient(supabaseUrl, supabasePublishableKey)
 ```
 
